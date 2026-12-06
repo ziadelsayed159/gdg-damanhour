@@ -1,0 +1,8 @@
+{
+  "name": "GDG Damanhour",
+  "description": "Official bilingual community hub, events calendar, tech tracks, and organizer portal for Google Developer Group Damanhour.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
